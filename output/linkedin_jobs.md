@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-11-28 08:22 UTC*
+*Last updated: 2026-11-28 22:16 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Data Engineer AWS senior (freelance, temps plein, hybride, Paris 15e)](https://www.linkedin.com/jobs/view/4496046554/) — Selego
+- 📍 **Location:** Paris, Île-de-France, France
+- 🕒 **Posted:** 2026-11-28
