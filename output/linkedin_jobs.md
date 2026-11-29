@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-11-29 03:15 UTC*
+*Last updated: 2026-11-29 12:20 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Data Engineer](https://www.linkedin.com/jobs/view/4480397825/) — Capgemini Engineering
+- 📍 **Location:** Blagnac, Occitanie, France
+- 🕒 **Posted:** 2026-11-29
