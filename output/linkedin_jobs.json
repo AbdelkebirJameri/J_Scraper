@@ -1,29 +1,7 @@
 {
-  "scraped_at": "2026-11-28 22:16 UTC",
-  "total": 1,
-  "new_count": 1,
-  "jobs": [
-    {
-      "company": "Selego",
-      "title": "Data Engineer AWS senior (freelance, temps plein, hybride, Paris 15e)",
-      "location": "Paris, Île-de-France, France",
-      "url": "https://www.linkedin.com/jobs/view/4496046554/",
-      "date_posted": "2026-11-28",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "On cherche un data engineer senior pour l'équipe Data et IA d'un grand groupe média public, à Paris 15e.\n\nL'équipe construit la plateforme qui enrichit les métadonnées des contenus du groupe avec de l'IA et de l'IA générative. Tu conçois, construis et fais tourner l'infrastructure AWS qui porte ces traitements, avec les data scientists de l'équipe.\n\nMission en freelance à temps plein, à partir du 4 janvier 2027. 3 mois fermes, renouvelables par périodes de 3 mois, jusqu'à 3 ans. Sur site au moins la moitié du temps, le reste à distance. Le matériel est fourni sur place.\n\nCe que tu fais\n\nDévelopper la plateforme de microservices sur AWS\nConstruire les pipelines de traitement de données, surtout des contenus média\nMettre en production les cas d'usage des métiers du groupe\nGarder les données fiables, de qualité et accessibles\nMaintenir et optimiser les systèmes de données en place\n\nCe qu'on attend\n\nAu moins 5 ans de data engineering, dont du big data. C'est le premier critère.\nAWS en pratique : S3, Lambda, RDS, EventBridge\nPython, SQL et une base de données graphe\nLe traitement de données non structurées\nUne architecture microservices et l'appel d'API externes\nDocker et Kubernetes, GitLab CI et Terraform\nUne expérience chez un client du service public, exigée par le client\nUn français parfait, à l'écrit comme à l'oral, et le calme dans les échanges tendus\n\nPour postuler\n\nEn haut de ton CV, écris en deux lignes ton nombre d'années en data engineering, les services AWS que tu as mis en production, et le client public pour qui tu as travaillé. Indique aussi ton TJM et si tu es disponible le 4 janvier.\n\nLa mission démarre si le client nous la confie. On a sa réponse avant fin décembre.\n\nShow more\n\nShow less\n\nSeniority level\n\nAssociate\n\nEmployment type\n\nContract\n\nIndustries\n\nIT Services and IT Consulting"
-    }
-  ],
-  "new_jobs": [
-    {
-      "company": "Selego",
-      "title": "Data Engineer AWS senior (freelance, temps plein, hybride, Paris 15e)",
-      "location": "Paris, Île-de-France, France",
-      "url": "https://www.linkedin.com/jobs/view/4496046554/",
-      "date_posted": "2026-11-28",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "On cherche un data engineer senior pour l'équipe Data et IA d'un grand groupe média public, à Paris 15e.\n\nL'équipe construit la plateforme qui enrichit les métadonnées des contenus du groupe avec de l'IA et de l'IA générative. Tu conçois, construis et fais tourner l'infrastructure AWS qui porte ces traitements, avec les data scientists de l'équipe.\n\nMission en freelance à temps plein, à partir du 4 janvier 2027. 3 mois fermes, renouvelables par périodes de 3 mois, jusqu'à 3 ans. Sur site au moins la moitié du temps, le reste à distance. Le matériel est fourni sur place.\n\nCe que tu fais\n\nDévelopper la plateforme de microservices sur AWS\nConstruire les pipelines de traitement de données, surtout des contenus média\nMettre en production les cas d'usage des métiers du groupe\nGarder les données fiables, de qualité et accessibles\nMaintenir et optimiser les systèmes de données en place\n\nCe qu'on attend\n\nAu moins 5 ans de data engineering, dont du big data. C'est le premier critère.\nAWS en pratique : S3, Lambda, RDS, EventBridge\nPython, SQL et une base de données graphe\nLe traitement de données non structurées\nUne architecture microservices et l'appel d'API externes\nDocker et Kubernetes, GitLab CI et Terraform\nUne expérience chez un client du service public, exigée par le client\nUn français parfait, à l'écrit comme à l'oral, et le calme dans les échanges tendus\n\nPour postuler\n\nEn haut de ton CV, écris en deux lignes ton nombre d'années en data engineering, les services AWS que tu as mis en production, et le client public pour qui tu as travaillé. Indique aussi ton TJM et si tu es disponible le 4 janvier.\n\nLa mission démarre si le client nous la confie. On a sa réponse avant fin décembre.\n\nShow more\n\nShow less\n\nSeniority level\n\nAssociate\n\nEmployment type\n\nContract\n\nIndustries\n\nIT Services and IT Consulting"
-    }
-  ]
+  "scraped_at": "2026-11-29 03:15 UTC",
+  "total": 0,
+  "new_count": 0,
+  "jobs": [],
+  "new_jobs": []
 }
