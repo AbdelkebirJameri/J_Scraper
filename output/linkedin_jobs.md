@@ -1,6 +1,20 @@
 # 🔥 LinkedIn — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-11-30 03:36 UTC*
+*Last updated: 2026-12-01 06:06 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**4 new role(s)** since last run · 4 total in last 1h
 
-No new roles since the last run.
+### [Consultant.e Data engineer confirmé.e](https://www.linkedin.com/jobs/view/4496260538/) — Kanbios
+- 📍 **Location:** Paris, Île-de-France, France
+- 🕒 **Posted:** 2026-12-01
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4496250994/) — MP DATA
+- 📍 **Location:** Boulogne-Billancourt, Île-de-France, France
+- 🕒 **Posted:** 2026-12-01
+
+### [DBA Teradata ou Data engineer - MLDM](https://www.linkedin.com/jobs/view/4494823052/) — Free-Work
+- 📍 **Location:** Lyon, Auvergne-Rhône-Alpes, France
+- 🕒 **Posted:** 2026-12-01
+
+### [BE - Data Engineer](https://www.linkedin.com/jobs/view/4202881981/) — CBTW
+- 📍 **Location:** Brussels, Brussels Region, Belgium
+- 🕒 **Posted:** 2026-12-01
