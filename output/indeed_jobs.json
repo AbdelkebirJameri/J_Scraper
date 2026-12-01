@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-30 14:32 UTC",
+  "scraped_at": "2026-12-01 06:06 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "DAVIDSON PARIS",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "DAVIDSON PARIS",
-      "title": "Ingénieur Data Talend (H/F)",
-      "location": "Paris, A8, France",
-      "url": "https://fr.indeed.com/viewjob?jk=036bec32927a0497",
-      "direct_url": "https://www.efinancialcareers.fr/jobs-France-Paris-Ing%C3%A9nieur_Data_Talend_HF.id25043624",
-      "company_url": "https://fr.indeed.com/cmp/Davidson-Paris",
-      "date_posted": "2026-11-30",
-      "description": "Rejoindre Davidson, ce n'est pas seulement intégrer un groupe de 3000 consultants dans 6 pays et 2 continents, c'est intégrer LA société qui a été élue par ses salariés Great Place To Work France et Europe pendant 4 ans mais aussi une des plus grandes B Corp de France, nommée Best of the World dans la catégorie collaborateurs\" en 2022 ! (Les B Corp\" formant une communauté de sociétés qui ont décidé d'être non pas les meilleures du monde mais les meilleures POUR le monde).  \n  \nParce que notre développement repose sur des principes forts :  \n\n* Un profond respect de l'ensemble de nos parties prenantes : consultant(e)s, clients et fournisseurs. Car si le travail ne fait pas le bonheur\", il peut cependant faire le malheur\". Nous nous engageons donc à écouter et agir avec honnêteté.\n* Une égalité des chances dans le traitement de nos candidatures et dans la gestion de carrière de nos salarié(e)s. Nous croyons en un milieu de travail où équité F/H, inclusion et diversité sont la norme.\n* Une empreinte environnementale minimale, et sociétale maximale. C'est pourquoi, au-delà des missions que vous réaliserez, vous pourrez également contribuer à des projets que Davidson soutient : missions de solidarité internationale (avec Planète Urgence), bénévolat auprès d'associations (chaque Davidsonien(ne) dispose de 3 jours par an pour intervenir à leurs côtés), accompagnement d'étudiant(e)s issus de milieux peu favorisés (avec Article 1), investissement dans des startups développant des solutions innovantes, actions collectives et individuelles pour la réduction de notre impact carbone...\n* Un Management adhocratique basé sur la mise en œuvre des principes de l'entreprise horizontale\" et du management tribal\". Sur ce dernier point une précision d'importance : le bien-être au travail est un luxe qu'il faut pouvoir s'offrir en étant une entreprise solide\". Ceci induit pour les Davidsonien(ne)s d'allier prises d'initiative, engagement et professionnalisme. Car sans travail, le talent n'est qu'une sale manie\". Et cela nous incite à chercher à recruter des personnes... meilleures que nous ...\n\n  \nNous encourageons les candidatures de personnes en situation de handicap, et nous nous engageons à répondre au mieux à leurs besoins spécifiques.  \n  \n**Profil / Mission**  \n  \n**Mission Data Engineer - Consultant Davidson**  \n  \nEn tant qu'Ingénieur Data, vous interviendrez chez nos clients pour apporter votre expertise data, être force de proposition sur les choix technologiques, et garantir la fiabilité et la performance des traitements de données au sein du SI.  \n  \n**Vos responsabilités principales :**  \n\n* Concevoir, développer et optimiser des pipelines de données (ETL, automatisation des flux, monitoring, gestion des performances)\n* Maintenir et faire évoluer les composants existants, en assurant la correction des anomalies détectées et en anticipant les évolutions nécessaires\n* Assurer la qualité, la sécurité et la conformité des données : mise en place de contrôles, sécurisation des flux, RGPD & autres normes\n  \n\n  \n  \n**Ce qui fait la différence chez Davidson :**  \n  \nLa diversité des missions data. Vous pourrez explorer plusieurs facettes du métier : ingénierie des données, gouvernance, visualisation, décisionnel, architecture... L'idée, c'est d'apprendre en continu tout en ayant de l'impact.  \n  \n**Par exemple, vous pourrez être amené à avoir ce type de missions ponctuellement :**  \n\n* Contribuer à la valorisation des données : analyses exploratoires, mise à disposition des données pour la BI ou les équipes métiers, soutien à la prise de décision\n* Gérer l'infrastructure data : configuration des bases, maintenance, déploiement de data Warehouse/lakes, gestion du stockage et de la scalabilité\n  \n\n  \n  \n**Stack technique :**  \n\n* ETL / intégration : Talend\n* Langages : Java, Python, Shell\n* Cloud et stockage : GCP, Bigquery, Dataflow\n* Outils de restitutions/ visualisation : PowerBI, Business object, Data studio\n* Outils d'orchestration : AriFlow, Kestra\n* DevOps : Docker, Kubernetes, Git\n* Bases de données : PostgreSQL, Teradata, Oracle\n  \n\n  \n  \n**Compétences requises ou à acquérir**  \n\n* Diplômé•e d'un Master ou d'un diplôme d'Ingénieur en informatique, data ou équivalent\n* Vous avez une expérience réussie (post-diplôme) en tant qu'Ingénieur Data\n* Vous êtes curieux.se, rigoureux.se, et vous aimez évoluer dans des environnements techniquement exigeants et stimulants\n  \n\n  \n  \n**Pourquoi Davidson ?**  \n\n* Intégrez une Tribe métier dynamique, où le partage, la veille et la transmission des savoirs font partie du quotidien. (MeetUp, atelier technique, rédaction d'articles, participation au sein des écoles partenaires...)\n* Mettez vos compétences au service d'un numérique plus responsable, en intégrant éco-conception, sobriété et engagement RSE à chaque projet\n* La possibilité de s'engager dans des projets ambitieux, avoir un suivi de carrière et un coaching pour atteindre au mieux vos objectifs de carrière\n* Rejoindre une communauté qui est animé par le partage de connaissances, de valeurs et de passion ! Et aussi de bons moments, afterworks, soirées d'entreprises, évènements extérieurs. Le tout en ayant le choix et avoir un bon équilibre vie privée, vie professionnelle",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
