@@ -1,20 +1,32 @@
 # 🔥 LinkedIn — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-01 06:06 UTC*
+*Last updated: 2026-12-02 13:09 UTC*
 
-**4 new role(s)** since last run · 4 total in last 1h
+**7 new role(s)** since last run · 7 total in last 1h
 
-### [Consultant.e Data engineer confirmé.e](https://www.linkedin.com/jobs/view/4496260538/) — Kanbios
+### [CDI – Data Engineer (H/F)](https://www.linkedin.com/jobs/view/4488393967/) — Chloé
 - 📍 **Location:** Paris, Île-de-France, France
-- 🕒 **Posted:** 2026-12-01
+- 🕒 **Posted:** 2026-12-02
 
-### [Data Engineer](https://www.linkedin.com/jobs/view/4496250994/) — MP DATA
-- 📍 **Location:** Boulogne-Billancourt, Île-de-France, France
-- 🕒 **Posted:** 2026-12-01
+### [KERING Data Engineer](https://www.linkedin.com/jobs/view/4497654415/) — Kering
+- 📍 **Location:** Paris, Île-de-France, France
+- 🕒 **Posted:** 2026-12-02
 
-### [DBA Teradata ou Data engineer - MLDM](https://www.linkedin.com/jobs/view/4494823052/) — Free-Work
-- 📍 **Location:** Lyon, Auvergne-Rhône-Alpes, France
-- 🕒 **Posted:** 2026-12-01
+### [Data Engineer AWS – Data Platform / IA (H/F)](https://www.linkedin.com/jobs/view/4417060693/) — Davidson consulting
+- 📍 **Location:** Valbonne, Provence-Alpes-Côte d'Azur, France
+- 🕒 **Posted:** 2026-12-02
 
-### [BE - Data Engineer](https://www.linkedin.com/jobs/view/4202881981/) — CBTW
-- 📍 **Location:** Brussels, Brussels Region, Belgium
-- 🕒 **Posted:** 2026-12-01
+### [Data Engineer - Plateforme ML (H/F)](https://www.linkedin.com/jobs/view/4484355720/) — DGSE - Direction Générale de la Sécurité Extérieure
+- 📍 **Location:** Paris, Île-de-France, France
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Engineer (H/F)](https://www.linkedin.com/jobs/view/4495954749/) — Artemys Agil-IT (groupe Artemys)
+- 📍 **Location:** Rouen, Normandy, France
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Engineer (H/F)](https://www.linkedin.com/jobs/view/4495965646/) — Artemys Agil-IT (groupe Artemys)
+- 📍 **Location:** Rouen, Normandy, France
+- 🕒 **Posted:** 2026-12-02
+
+### [AI & Data Engineer](https://www.linkedin.com/jobs/view/4472777179/) — iO
+- 📍 **Location:** Ghent Metropolitan Area
+- 🕒 **Posted:** 2026-12-02
