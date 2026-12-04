@@ -1,24 +1,72 @@
 # 🔥 LinkedIn — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-03 17:39 UTC*
+*Last updated: 2026-12-04 09:48 UTC*
 
-**5 new role(s)** since last run · 5 total in last 1h
+**17 new role(s)** since last run · 17 total in last 1h
 
-### [Data Engineer F/H](https://www.linkedin.com/jobs/view/4495473724/) — Dalkia
-- 📍 **Location:** Angers, Pays de la Loire, France
-- 🕒 **Posted:** 2026-12-03
+### [Lead Tech Talend H/F/NB](https://www.linkedin.com/jobs/view/3732231862/) — Keyrus
+- 📍 **Location:** Sophia Antipolis, Provence-Alpes-Côte d'Azur, France
+- 🕒 **Posted:** 2026-12-04
 
-### [Ingénieur Migration de Données / ERP – SQL & ETL (H/F)](https://www.linkedin.com/jobs/view/4495193881/) — Robert Half
-- 📍 **Location:** Gennevilliers, Île-de-France, France
-- 🕒 **Posted:** 2026-12-03
+### [Data Engineer H/F](https://www.linkedin.com/jobs/view/4495794342/) — Ippon Technologies
+- 📍 **Location:** Greater Lille Metropolitan Area
+- 🕒 **Posted:** 2026-12-04
 
-### [Data Engineer Junior (H/F) - CDI](https://www.linkedin.com/jobs/view/4495711425/) — Soeur
-- 📍 **Location:** Paris, Île-de-France, France
-- 🕒 **Posted:** 2026-12-03
+### [Data Engineer Confirmé (Cloud Snowflake) F/H](https://www.linkedin.com/jobs/view/4490341107/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
 
-### [AI Native Data Engineer (Databricks) – H/F](https://www.linkedin.com/jobs/view/4497314581/) — Devoteam Data Driven
-- 📍 **Location:** Levallois-Perret, Île-de-France, France
-- 🕒 **Posted:** 2026-12-03
+### [Data Engineer Confirmé (Cloud Snowflake) F/H](https://www.linkedin.com/jobs/view/4490319976/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
 
-### [Data Engineer Senior (H/F) (IT) / Freelance](https://www.linkedin.com/jobs/view/4495716121/) — Free-Work
-- 📍 **Location:** Paris, Île-de-France, France
-- 🕒 **Posted:** 2026-12-03
+### [Data Engineer Confirmé (Cloud Snowflake) F/H](https://www.linkedin.com/jobs/view/4490331507/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer / Analytics Engineer (H/F)](https://www.linkedin.com/jobs/view/4498509360/) — Pluraskills
+- 📍 **Location:** Greater Paris Metropolitan Region
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer Confirmé (Cloud GCP) F/H](https://www.linkedin.com/jobs/view/4490336356/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer Confirmé (Cloud GCP) F/H](https://www.linkedin.com/jobs/view/4490338309/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer Confirmé (Cloud GCP) F/H](https://www.linkedin.com/jobs/view/4490336329/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer (Cloud Azure) F/H](https://www.linkedin.com/jobs/view/4490337365/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer Confirmé (Cloud Azure) F/H](https://www.linkedin.com/jobs/view/4489207432/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer Confirmé (Cloud Azure) F/H](https://www.linkedin.com/jobs/view/4490341114/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer Confirmé (Cloud Azure) F/H](https://www.linkedin.com/jobs/view/4490340223/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer Confirmé (Cloud Azure) F/H](https://www.linkedin.com/jobs/view/4490333395/) — VISEO
+- 📍 **Location:** Toulouse, Occitanie, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Cloud Data Engineer F/H](https://www.linkedin.com/jobs/view/4490328653/) — VISEO
+- 📍 **Location:** Grenoble, Auvergne-Rhône-Alpes, France
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Engineer](https://www.linkedin.com/jobs/view/4498514179/) — Sixth Dimension
+- 📍 **Location:** Antwerp, Flemish Region, Belgium
+- 🕒 **Posted:** 2026-12-04
+
+### [Senior Data Engineer](https://www.linkedin.com/jobs/view/4495796264/) — Kingfisher Recruitment
+- 📍 **Location:** Kasterlee, Flemish Region, Belgium
+- 🕒 **Posted:** 2026-12-04
