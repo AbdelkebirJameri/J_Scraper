@@ -1,5 +1,5 @@
 # 🟩 Glassdoor — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-04 23:08 UTC*
+*Last updated: 2026-12-05 07:28 UTC*
 
 **0 new role(s)** since last run · 0 total in last 24h
 
