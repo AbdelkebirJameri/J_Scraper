@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-04 22:50 UTC",
+  "scraped_at": "2026-12-05 03:52 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Insitoo freelances",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Insitoo freelances",
-      "title": "Développeur Talend / Talaxie / Shell H/F (IT) / Freelance",
-      "location": "Paris, A8, France",
-      "url": "https://fr.indeed.com/viewjob?jk=276921c2c8a747c7",
-      "direct_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-autre-langage-cobol-perl-vba-ruby-shell/developpeur-talend-talaxie-shell-h-f?utm_source=indeed&utm_medium=organic&utm_campaign=indeed_organic_fr_all_fl",
-      "company_url": "https://fr.indeed.com/cmp/Insitoo-Freelances",
-      "date_posted": "2026-12-04",
-      "description": "Insitoo recherche pour l'un de ses clients grands comptes, un acteur majeur du transport public, un Développeur Talend Sénior H/F pour renforcer l'équipe en charge des systèmes d'information RH.\n  \n  \n? Le contexte\n  \n  \nVous rejoignez l'équipe qui conçoit et maintient le SI RH d'un groupe de plus de 70 000 collaborateurs. Au c?ur de ce SI se trouve un middleware d'intégration Talend qui fait communiquer les applications RH entre elles : Workday, paie, formation, prévention, gestion documentaire. Talend Open Studio n'étant plus maintenu, les jobs doivent être migrés vers Talaxie. Vous assurerez aussi le maintien en production d'une application de gestion des temps.\n  \n  \n**Profil candidat:****Vos missions :**  \nMiddleware d'intégration (build)\n  \n  \nMettre à niveau les jobs Talend (ToS 6.5 et 8.0.1) et les migrer vers Talaxie\n  \n  \nRéduire la dette technique et maintenir les jobs en production\n  \n  \nDévelopper de nouveaux flux pour les applications RH\n  \n  \nMaintenir les scripts shell utilisés par les automates\n  \n  \nGérer les sources sous GitLab et faire évoluer les pipelines CI/CD\n  \n  \nApplication de gestion des temps (run / MCO)\n  \n  \nGarantir le bon fonctionnement en production, en préproduction et en recette\n  \n  \nDévelopper et faire évoluer les scripts shell Linux\n  \n  \nDiagnostiquer et résoudre les incidents complexes avec l'exploitation, les éditeurs et les équipes projet\n  \n  \nSuperviser les traitements batch, les interfaces et les échanges de fichiers (SFTP)\n  \n  \n**Administrer 5 environnements de recette :** rafraîchissement des bases, déploiements, paramétrage\n  \n  \nSuivre les anomalies et les évolutions dans JIRA, et réaliser les analyses d'impact\n  \n  \nRédiger et mettre à jour la documentation technique et les procédures d'exploitation\n  \n  \n**Profil recherché :**  \n**Indispensable :**  \n8 à 15 ans d'expérience en développement et intégration\n  \n  \n**Talend Open Studio confirmé :** tJava et variables de contexte\n  \n  \nShell / bash et très bonne maîtrise de Linux/Unix\n  \n  \nSQL avancé sur Oracle et PostgreSQL\n  \n  \nGit, Jenkins, CI/CD\n  \n  \n**Expérience de MCO / run :** analyse de logs, diagnostic d'incidents\n  \n  \n**Interfaces entre SI :** traitements batch, échanges de fichiers, SFTP\n  \n  \n**Fortement apprécié :**  \nWorkday (HCM, Studio, Extend)\n  \n  \nUne expérience de migration Talend ou de Talaxie\n  \n  \nAnsible, Java/Tomcat/Apache, API REST/Postman\n  \n  \n**Le petit plus :**  \nChronogestor ou un autre outil de gestion des temps (GTA)\n  \n  \nUne expérience dans le domaine SIRH ou la paie\n  \n  \n**Savoir-être :** rigueur, autonomie, force de proposition, aisance relationnelle et qualité rédactionnelle.",
-      "salary": "$480–$530/day",
-      "salary_source": "direct_data",
-      "salary_currency": "EUR",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
