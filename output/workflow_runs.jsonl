@@ -1368,3 +1368,4 @@
 {"job_count": 0, "run_attempt": "1", "run_id": "48209319703", "timestamp": "2026-12-09T01:59:32Z", "workflow": "ziprecruiter"}
 {"job_count": 0, "run_attempt": "1", "run_id": "48210234237", "timestamp": "2026-12-09T02:07:00Z", "workflow": "google_jobs"}
 {"job_count": 0, "run_attempt": "1", "run_id": "48211167337", "timestamp": "2026-12-09T02:12:45Z", "workflow": "hiringcafe"}
+{"job_count": 3, "run_attempt": "1", "run_id": "48311578350", "timestamp": "2026-12-09T13:36:28Z", "workflow": "linkedin"}
