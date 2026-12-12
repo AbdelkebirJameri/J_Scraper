@@ -1,29 +1,7 @@
 {
-  "scraped_at": "2026-12-10 06:00 UTC",
-  "total": 1,
-  "new_count": 1,
-  "jobs": [
-    {
-      "company": "Free-Work",
-      "title": "Data Engineer / Snowflake & Datamarts (H/F) – Mission freelance (IT) / Freelance",
-      "location": "Lille, Hauts-de-France, France",
-      "url": "https://www.linkedin.com/jobs/view/4500643895/",
-      "date_posted": "2026-12-10",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "Nous recherchons activement un(e) Data Engineer Snowflake freelance\npour accompagner un acteur reconnu du secteur financier, dans la structuration de son pôle Data et le développement de datamarts.\n\nBasé(e) à Lille\n, vous mettrez en place des datamarts structurés, fiabilisés et documentés, à partir de données brutes déjà ingérées dans Snowflake. Ces livrables permettront aux équipes Data Analytics et Métiers de disposer de données directement exploitables pour le pilotage opérationnel et financier.\n\nVos responsabilités :\n\nAnalyser les sources de données existantes, évaluer leur qualité et définir l'architecture cible ainsi que les conventions de nommage.\nConcevoir des modèles dimensionnels (tables de faits, dimensions et historisation) et développer les transformations Snowflake (nettoyage, dédoublonnage, normalisation, réconciliation et calcul des indicateurs).\nDéployer des contrôles automatisés de qualité des données, ainsi que des dispositifs d'orchestration, de supervision et d'alerting.\nIndustrialiser les traitements, automatiser les déploiements, gérer les accès et la sécurité, et optimiser les performances et les coûts Snowflake.\nDocumenter les modèles et règles de gestion, réaliser les tests de recette et assurer le transfert de compétences aux équipes internes.\n\nProfil candidat:\n\nMinimum 5 ans d'expérience en Data Engineering, dont au moins 3 ans de pratique de Snowflake.\nExpérience confirmée en construction de datamarts ou de data warehouses à partir de sources de données brutes et hétérogènes, ainsi qu’en modélisation décisionnelle (modèles dimensionnels).\nMaîtrise avancée de Snowflake en environnement de production : architecture, optimisation des performances et des coûts.\nExpertise en SQL et bonne connaissance de Data Build Tool (dbt).\nAisance avec Git, les pratiques CI/CD appliquées à la Data et les outils de Data Quality.\nBon niveau en anglais, à l’écrit comme à l’oral.\nUne expérience dans un environnement régulé (banque, finance, assurance) sera un atout.\n\nShow more\n\nShow less\n\nSeniority level\n\nMid-Senior level\n\nEmployment type\n\nFull-time\n\nIndustries\n\nTechnology, Information and Internet"
-    }
-  ],
-  "new_jobs": [
-    {
-      "company": "Free-Work",
-      "title": "Data Engineer / Snowflake & Datamarts (H/F) – Mission freelance (IT) / Freelance",
-      "location": "Lille, Hauts-de-France, France",
-      "url": "https://www.linkedin.com/jobs/view/4500643895/",
-      "date_posted": "2026-12-10",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "Nous recherchons activement un(e) Data Engineer Snowflake freelance\npour accompagner un acteur reconnu du secteur financier, dans la structuration de son pôle Data et le développement de datamarts.\n\nBasé(e) à Lille\n, vous mettrez en place des datamarts structurés, fiabilisés et documentés, à partir de données brutes déjà ingérées dans Snowflake. Ces livrables permettront aux équipes Data Analytics et Métiers de disposer de données directement exploitables pour le pilotage opérationnel et financier.\n\nVos responsabilités :\n\nAnalyser les sources de données existantes, évaluer leur qualité et définir l'architecture cible ainsi que les conventions de nommage.\nConcevoir des modèles dimensionnels (tables de faits, dimensions et historisation) et développer les transformations Snowflake (nettoyage, dédoublonnage, normalisation, réconciliation et calcul des indicateurs).\nDéployer des contrôles automatisés de qualité des données, ainsi que des dispositifs d'orchestration, de supervision et d'alerting.\nIndustrialiser les traitements, automatiser les déploiements, gérer les accès et la sécurité, et optimiser les performances et les coûts Snowflake.\nDocumenter les modèles et règles de gestion, réaliser les tests de recette et assurer le transfert de compétences aux équipes internes.\n\nProfil candidat:\n\nMinimum 5 ans d'expérience en Data Engineering, dont au moins 3 ans de pratique de Snowflake.\nExpérience confirmée en construction de datamarts ou de data warehouses à partir de sources de données brutes et hétérogènes, ainsi qu’en modélisation décisionnelle (modèles dimensionnels).\nMaîtrise avancée de Snowflake en environnement de production : architecture, optimisation des performances et des coûts.\nExpertise en SQL et bonne connaissance de Data Build Tool (dbt).\nAisance avec Git, les pratiques CI/CD appliquées à la Data et les outils de Data Quality.\nBon niveau en anglais, à l’écrit comme à l’oral.\nUne expérience dans un environnement régulé (banque, finance, assurance) sera un atout.\n\nShow more\n\nShow less\n\nSeniority level\n\nMid-Senior level\n\nEmployment type\n\nFull-time\n\nIndustries\n\nTechnology, Information and Internet"
-    }
-  ]
+  "scraped_at": "2026-12-12 07:52 UTC",
+  "total": 0,
+  "new_count": 0,
+  "jobs": [],
+  "new_jobs": []
 }
