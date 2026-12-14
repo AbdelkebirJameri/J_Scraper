@@ -1,5 +1,5 @@
 # 🏛 CalCareers — California State Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-13 06:20 UTC*
+*Last updated: 2026-12-14 06:18 UTC*
 
 **0 new role(s)** since last run · 0 total in current CalCareers postings
 
