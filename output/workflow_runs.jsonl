@@ -1412,3 +1412,4 @@
 {"job_count": 0, "run_attempt": "1", "run_id": "49369573989", "timestamp": "2026-12-14T19:12:18Z", "workflow": "biotech"}
 {"job_count": 3, "run_attempt": "1", "run_id": "49535251802", "timestamp": "2026-12-15T12:36:43Z", "workflow": "linkedin"}
 {"job_count": 0, "run_attempt": "1", "run_id": "49541058732", "timestamp": "2026-12-15T12:37:15Z", "workflow": "glassdoor"}
+{"job_count": 0, "run_attempt": "1", "run_id": "49544814846", "timestamp": "2026-12-15T12:55:31Z", "workflow": "ziprecruiter"}
