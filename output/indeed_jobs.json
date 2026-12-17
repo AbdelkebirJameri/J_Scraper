@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17 19:59 UTC",
+  "scraped_at": "2026-12-17 23:54 UTC",
   "total": 2,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "FRISBEE PROFILING",
@@ -40,24 +40,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "OVAM",
-      "title": "Data engineer (VDAB) via Vlaanderen connect Data engineer (VDAB) via Vlaanderen connect",
-      "location": "Brussels, BRU, Belgium",
-      "url": "https://be.indeed.com/viewjob?jk=0c7ca8813320ae9b",
-      "direct_url": "https://www.vlaanderen.be/Job/vdab-73983891",
-      "company_url": "https://be.indeed.com/cmp/Ovam",
-      "date_posted": "2026-12-17",
-      "description": "Vacatureniveau\n\nGraduaats- of bachelorniveau\n\nOrganisatie\n\nVlaanderen Connect.\n\nContract\n\nVaste job\n\nVoltijds\n\n  \n\n**Je functie in het kort**\n--------------------------\n\nVDAB zoekt een Data Engineer voor het data intelligence team. Dit team telt zo'n 40 collega’s. Zij voorzien interne en externe data gebruikers van oplossingen. Denk aan management rapportering en business analyse. Ook leveren ze input voor AI toepassingen. Je werkt bijvoorbeeld mee aan de transitie van een klassieke data toolset (data warehouse) naar een recenter platform op cloudera technologie (data lake).\n\n**Waarom zou de kandidaat voor deze functie moeten kiezen?**\n\nJe komt terecht in een uitdagende omgeving, in een team met een joviale en inclusieve cultuur waar je kan werken met moderne technologie. Bovendien bouw je mee aan een betere ondersteuning van de Vlaamse arbeidsmarkt\n\n*Wat is het doel van de functie ?*\n\n* Je zal een belangrijke rol spelen in een uitgebreide portfolio aan projecten die gepland staan om het bestaande dataplatform te vernieuwen en verder uit te breiden.\n* Je werkt in een compact agile team met een scrum aanpak. Je configureert de nodige ELT stromen in DBT en/of NIFI om data te transformeren.\n* Je voegt data elementen toe aan de datavault met de Vaultspeed automator.\n* Je stelt dimensionele datamodellen op om de gewenste datasets te ontwerpen.\n* Je schrijft SQL-queries om de gewenste datasets voor dataproducten te creeëren.\n* Je test en valideert dataproducten om de kwaliteit en integriteit te waarborgen en testbevindingen op te lossen.\n* Je documenteert de end-2-end oplossing\n* Je geeft ondersteuning bij problemen, performance issues en werkt mee aan procesverbeteringen- en optimalisaties.\n* Je verfijnt, samen met de functioneel analist, de gevraagde requirements voor een dataproduct en vertaalt deze naar een concrete oplossing.\n* Je evalueert de technische haalbaarheid, beheersbaarheid en kostefficiëntie van een dataproduct en stelt hieromtrent verbeteringen voor.\n\n**De 3 belangrijkste verantwoordelijkheden:**\n\n* Correct opbouwen van datapipelines die een oplossing biedt aan de beschreven user story\n* Zorgen dat de geschreven code correct getest en gedocumenteerd is.\n* Het scrum team versterken door een actief teamlid te zijn.\n\n**Wat zijn de belangrijkste taken?**\n\n* Bouwen van data pipelines in moderne ETL/ELT tools zoals DBT en NIFI\n* Het onderhouden van het data platform van VDAB\n* Schrijven en uitvoeren van unit tests om de gebouwde code te valideren\n* Opvolgen en ondersteunen van de operationele processen in het team, inclusief oplossen van voorkomende bugs\n\n**Wie ben jij?**\n----------------\n\n**Vaardigheden**\n\n* Bachelor of gelijkwaardig door ervaring\n* Je hebt minimum 5 jaar praktische werkervaring als data engineer.\n* Je kan bijvoorbeeld zelfstandig SQL-queries schrijven om testdata te selecteren of flows te begrijpen. Je kent de componenten en kritische tussenstappen in zowel data warehouse als event-gedreven datastromen. En je kan documentatie opstellen.\n* Je hebt aantoonbare ervaring met het maken en ontwikkelen van data pipelines in DBT.\n* Je hebt kennis van Nifi en Kafka.\n* Je bent thuis in GIT en weet hoe je metadata kan beheren. Je hebt ervaring met Hadoop en big data.\n* Bewezen kennis van CDP (Cloudera dataplatform) in een data & analytics context is een troef. Je kan die kennis staven door de nodige certificaties, relevante ervarin of een speciefiek leertraject.\n* Je weet hoe datasets performant gemaakt kunnen worden.\n* Je hebt al kennis gemaakt met data load refresh strategieën en met CI/CD.\n* Je begrijpt de basisconcepten van Agile en Scrum.\n* Aantoonbare ervaring met het ontwikkelen van applicaties of services in Python geeft jou net dat streepje voor op de anderen.\n* Kennis opbouw van een DWH en datamodellering (3e NV, data vault, dimensioneel)\n* Praktische kennis van javascript zien we als een plus\n* Event driven architectuur - begrijpen wat dit betekent op gebied van data\n* Je bent een echte teamplayer en sparring partner voor de functioneel analist en architecten, waar je sterke communicatieve vaardigheden (in het Nederlands) je helpen.\n* Je bent proactief ingesteld, houdt van een pragmatische aanpak en vindt het heerlijk na te denken over de data oplossingen van morgen.\n\n**Waar ga je werken**\n\nJe werkt 2 dagen in Brussel, op wandelafstand van het station Brussel Noord.\n\n**Jouw toekomstig team**\n\n40 personen, bestaande uit functioneel analisten, data engineers, front end developers en testers.\n\n**Wat zijn typische projecten van deze functie/afdeling?**\n\nData integreren in het VDAB data platform, datasets aanbieden aan de verschillende klanten binnen en buiten VDAB.\n\n**Jouw voordelen**\n------------------\n\nVlaanderen connect biedt een contract van 38 uur voor onbepaalde duur en een competitief salarispakket met:\n\n* Een aantrekkelijke bruto verloning (salaris tussen 3920 EUR en 5300 EUR, afhankelijk van ervaring, competenties en potentieel)\n* Een bonussysteem op basis van vast te leggen doelstellingen\n* 28 dagen verlof en extra wettelijke feestdagen (11/07, 02/11 en 15/11).\n* Een mobiliteitsbudget van 810 EUR/maand\n* Maaltijdcheques van 8 euro/dag (eigen bijdrage 1,09 euro/dag)\n* Een forfaitaire onkostenvergoeding van 165 EUR/maand\n* Een hospitalisatieverzekering (je kan gezinsleden aansluiten)\n* Een groepsverzekering (4% werkgeversbijdrage en 1% werknemersbijdrage)\n* Een arbeidsongevallenverzekering\n* Een opleidingsbudget\n* Flexibele werkuren\n* Mogelijkheden tot thuiswerk\n* Tegemoetkoming in de kosten van schoolvakantieopvang\n\n**Redenen om voor Vlaanderen Connect te kiezen!**\n\nWerk bij Vlaanderen Connect en maak elke dag tastbaar verschil voor 6,5 miljoen mensen, van je straat tot de toekomst van heel Vlaanderen. Duik in uitdagende projecten waar kwaliteit, resultaat en de nieuwste technologieën centraal staan. Groei tussen digitale experten, deel je talent en krijg de ruimte om je ambities waar te maken. Voel je écht gewaardeerd, voor wie je bent en wat je bijdraagt, a",
-      "salary": "$3920–$5300/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "EUR",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "selectiesvlaanderenconnect@vlaanderen.be",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
