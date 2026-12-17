@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17 02:53 UTC",
+  "scraped_at": "2026-12-17 03:30 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "FRISBEE PROFILING",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "FRISBEE PROFILING",
-      "title": "Développeur Talend ETL V8 (H/F) (IT) / Freelance",
-      "location": "Paris, A8, France",
-      "url": "https://fr.indeed.com/viewjob?jk=0447ecd9322d9279",
-      "direct_url": "https://www.free-work.com/fr/tech-it/job-mission/developpeur-autre-langage-cobol-perl-vba-ruby-shell/developpeur-talend-etl-v8-h-f-1?utm_source=indeed&utm_medium=organic&utm_campaign=indeed_organic_fr_all_fl",
-      "company_url": "https://fr.indeed.com/cmp/Frisbee-Profiling",
-      "date_posted": "2026-12-16",
-      "description": "Nous recherchons pour notre client direct, basé à Paris, un développeur Talend ETL confirmé (H/F).\n  \n  \n**Contexte :** vous interviendrez au sein d?une équipe de 4 personnes, dans le cadre d?un renfort.\n  \n  \n**Activités :** maintien en condition opérationnelle de la plateforme Talend et des interfaces, monitoring des flux, maintenance corrective et petites évolutions.\n  \n  \n**Profil :** 5 ans minimum d?expérience sur Talend ETL sont demandés, une première expérience professionnelle avec Talend V8, maîtrise de Talend Management Console (TMC).\n  \n  \nDémarrage en janvier 2027.\n  \n  \n2 jours de télétravail par semaine.\n  \n  \n**Profil candidat:**  \n5 ans minimum d'expérience sur Talend ETL / Data Integration.\n  \n  \nUne première expérience professionnelle avec Talend V8 est requise.\n  \n  \nExpérience de Talend Management Console (TMC).\n  \n  \nExpérience en maintenance corrective et évolutive de flux existants.\n  \n  \nLa connaissance de Talend ESB serait un plus.",
-      "salary": "$500–$600/day",
-      "salary_source": "direct_data",
-      "salary_currency": "EUR",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
