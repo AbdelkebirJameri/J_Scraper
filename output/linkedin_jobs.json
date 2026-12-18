@@ -1,7 +1,69 @@
 {
-  "scraped_at": "2026-12-17 23:54 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-18 19:54 UTC",
+  "total": 3,
+  "new_count": 3,
+  "jobs": [
+    {
+      "company": "Smile",
+      "title": "Ingénieur Talend \"Build\"",
+      "location": "Tangier, Tanger-Tetouan-Al Hoceima, Morocco",
+      "url": "https://www.linkedin.com/jobs/view/4469333562/",
+      "date_posted": "2026-12-18",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "SMILE est le leader du \"sourire\" au travail,\nmais aussi de l'intégration de solutions Open-Source.\nEnthousiastes, agiles et performants, notre vocation est de libérer le potentiel d'innovation des entreprises, à travers l'Open-Source !\n\nNos Smiliens experts accompagnent les entreprises dans des domaines aussi variés que le Digital, les Business Apps, l'Embarqué & l'IoT et l'Infrastructure : 2000 collaborateurs\nprésents dans 9 pays\n, avec 17 agences\nréparties en France et à l'international.\nNos marques expertes : SensioLabs, Neopixl, Alter Way, UX-Republic, Creativestyle et Synotis.\n\nNous sommes certifiés “Happy at Work” 2023 !😍\n\nAu sein de l'agence située à Casablanca, rejoignez une équipe dynamique dans une ambiance à taille humaine.\n\nNous recherchons un Ingénieur Talend \"Build\"\n\nMissions\n\nDévelopper, faire évoluer et maintenir des flux d'intégration de données en Talend (ETL/ESB)\nRéaliser et exécuter des tests unitaires\nRédiger et maintenir la base de documentation technique\nContribuer à l’évolution continue de l'écosystème\n\nEnvironnement technique:\n\nTalend :\nSGBD\nGit\nPostman\nGravitee\nActiveMQ\nDocker/Kubernetes\nGitlab CI\n\nSoft Skills:\n\nBonne communication\nRéactivité\nRigueur\nCuriosité\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nOther\n\nIndustries\n\nIT Services and IT Consulting"
+    },
+    {
+      "company": "Smile",
+      "title": "Expert Talend \"BUILD\" Freelance",
+      "location": "Marrakesh, Marrakesh-Safi, Morocco",
+      "url": "https://www.linkedin.com/jobs/view/4469325749/",
+      "date_posted": "2026-12-18",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "SMILE est le leader du \"sourire\" au travail,\nmais aussi de l'intégration de solutions Open-Source.\nEnthousiastes, agiles et performants, notre vocation est de libérer le potentiel d'innovation des entreprises, à travers l'Open-Source !\n\nNos Smiliens experts accompagnent les entreprises dans des domaines aussi variés que le Digital, les Business Apps, l'Embarqué & l'IoT et l'Infrastructure : 2000 collaborateurs\nprésents dans 9 pays\n, avec 17 agences\nréparties en France et à l'international.\nNos marques expertes : SensioLabs, Neopixl, Alter Way, UX-Republic, Creativestyle et Synotis.\n\nNous sommes certifiés “Happy at Work” 2023 !😍\n\nAu sein de l'agence située à Casablanca, rejoignez une équipe dynamique dans une ambiance à taille humaine.\n\nNous recherchons un Expert Talend \"BUILD\" en mode Freelance\n\nMissions\n\nDévelopper, faire évoluer et maintenir des flux d'intégration de données en Talend (ETL/ESB)\nRéaliser et exécuter des tests unitaires\nRédiger et maintenir la base de documentation technique\nContribuer à l’évolution continue de l'écosystème\n\nEnvironnement technique:\n\nTalend :\nSGBD\nGit\nPostman\nGravitee\nActiveMQ\nDocker/Kubernetes\nGitlab CI\n\nSoft Skills:\n\nBonne communication\nRéactivité\nRigueur\nCuriosité\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nOther\n\nIndustries\n\nIT Services and IT Consulting"
+    },
+    {
+      "company": "Smile",
+      "title": "Expert Talend \"BUILD\" Freelance",
+      "location": "Tangier, Tanger-Tetouan-Al Hoceima, Morocco",
+      "url": "https://www.linkedin.com/jobs/view/4469318827/",
+      "date_posted": "2026-12-18",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "SMILE est le leader du \"sourire\" au travail,\nmais aussi de l'intégration de solutions Open-Source.\nEnthousiastes, agiles et performants, notre vocation est de libérer le potentiel d'innovation des entreprises, à travers l'Open-Source !\n\nNos Smiliens experts accompagnent les entreprises dans des domaines aussi variés que le Digital, les Business Apps, l'Embarqué & l'IoT et l'Infrastructure : 2000 collaborateurs\nprésents dans 9 pays\n, avec 17 agences\nréparties en France et à l'international.\nNos marques expertes : SensioLabs, Neopixl, Alter Way, UX-Republic, Creativestyle et Synotis.\n\nNous sommes certifiés “Happy at Work” 2023 !😍\n\nAu sein de l'agence située à Casablanca, rejoignez une équipe dynamique dans une ambiance à taille humaine.\n\nNous recherchons un Expert Talend \"BUILD\" en mode Freelance\n\nMissions\n\nDévelopper, faire évoluer et maintenir des flux d'intégration de données en Talend (ETL/ESB)\nRéaliser et exécuter des tests unitaires\nRédiger et maintenir la base de documentation technique\nContribuer à l’évolution continue de l'écosystème\n\nEnvironnement technique:\n\nTalend :\nSGBD\nGit\nPostman\nGravitee\nActiveMQ\nDocker/Kubernetes\nGitlab CI\n\nSoft Skills:\n\nBonne communication\nRéactivité\nRigueur\nCuriosité\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nOther\n\nIndustries\n\nIT Services and IT Consulting"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Smile",
+      "title": "Ingénieur Talend \"Build\"",
+      "location": "Tangier, Tanger-Tetouan-Al Hoceima, Morocco",
+      "url": "https://www.linkedin.com/jobs/view/4469333562/",
+      "date_posted": "2026-12-18",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "SMILE est le leader du \"sourire\" au travail,\nmais aussi de l'intégration de solutions Open-Source.\nEnthousiastes, agiles et performants, notre vocation est de libérer le potentiel d'innovation des entreprises, à travers l'Open-Source !\n\nNos Smiliens experts accompagnent les entreprises dans des domaines aussi variés que le Digital, les Business Apps, l'Embarqué & l'IoT et l'Infrastructure : 2000 collaborateurs\nprésents dans 9 pays\n, avec 17 agences\nréparties en France et à l'international.\nNos marques expertes : SensioLabs, Neopixl, Alter Way, UX-Republic, Creativestyle et Synotis.\n\nNous sommes certifiés “Happy at Work” 2023 !😍\n\nAu sein de l'agence située à Casablanca, rejoignez une équipe dynamique dans une ambiance à taille humaine.\n\nNous recherchons un Ingénieur Talend \"Build\"\n\nMissions\n\nDévelopper, faire évoluer et maintenir des flux d'intégration de données en Talend (ETL/ESB)\nRéaliser et exécuter des tests unitaires\nRédiger et maintenir la base de documentation technique\nContribuer à l’évolution continue de l'écosystème\n\nEnvironnement technique:\n\nTalend :\nSGBD\nGit\nPostman\nGravitee\nActiveMQ\nDocker/Kubernetes\nGitlab CI\n\nSoft Skills:\n\nBonne communication\nRéactivité\nRigueur\nCuriosité\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nOther\n\nIndustries\n\nIT Services and IT Consulting"
+    },
+    {
+      "company": "Smile",
+      "title": "Expert Talend \"BUILD\" Freelance",
+      "location": "Marrakesh, Marrakesh-Safi, Morocco",
+      "url": "https://www.linkedin.com/jobs/view/4469325749/",
+      "date_posted": "2026-12-18",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "SMILE est le leader du \"sourire\" au travail,\nmais aussi de l'intégration de solutions Open-Source.\nEnthousiastes, agiles et performants, notre vocation est de libérer le potentiel d'innovation des entreprises, à travers l'Open-Source !\n\nNos Smiliens experts accompagnent les entreprises dans des domaines aussi variés que le Digital, les Business Apps, l'Embarqué & l'IoT et l'Infrastructure : 2000 collaborateurs\nprésents dans 9 pays\n, avec 17 agences\nréparties en France et à l'international.\nNos marques expertes : SensioLabs, Neopixl, Alter Way, UX-Republic, Creativestyle et Synotis.\n\nNous sommes certifiés “Happy at Work” 2023 !😍\n\nAu sein de l'agence située à Casablanca, rejoignez une équipe dynamique dans une ambiance à taille humaine.\n\nNous recherchons un Expert Talend \"BUILD\" en mode Freelance\n\nMissions\n\nDévelopper, faire évoluer et maintenir des flux d'intégration de données en Talend (ETL/ESB)\nRéaliser et exécuter des tests unitaires\nRédiger et maintenir la base de documentation technique\nContribuer à l’évolution continue de l'écosystème\n\nEnvironnement technique:\n\nTalend :\nSGBD\nGit\nPostman\nGravitee\nActiveMQ\nDocker/Kubernetes\nGitlab CI\n\nSoft Skills:\n\nBonne communication\nRéactivité\nRigueur\nCuriosité\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nOther\n\nIndustries\n\nIT Services and IT Consulting"
+    },
+    {
+      "company": "Smile",
+      "title": "Expert Talend \"BUILD\" Freelance",
+      "location": "Tangier, Tanger-Tetouan-Al Hoceima, Morocco",
+      "url": "https://www.linkedin.com/jobs/view/4469318827/",
+      "date_posted": "2026-12-18",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "SMILE est le leader du \"sourire\" au travail,\nmais aussi de l'intégration de solutions Open-Source.\nEnthousiastes, agiles et performants, notre vocation est de libérer le potentiel d'innovation des entreprises, à travers l'Open-Source !\n\nNos Smiliens experts accompagnent les entreprises dans des domaines aussi variés que le Digital, les Business Apps, l'Embarqué & l'IoT et l'Infrastructure : 2000 collaborateurs\nprésents dans 9 pays\n, avec 17 agences\nréparties en France et à l'international.\nNos marques expertes : SensioLabs, Neopixl, Alter Way, UX-Republic, Creativestyle et Synotis.\n\nNous sommes certifiés “Happy at Work” 2023 !😍\n\nAu sein de l'agence située à Casablanca, rejoignez une équipe dynamique dans une ambiance à taille humaine.\n\nNous recherchons un Expert Talend \"BUILD\" en mode Freelance\n\nMissions\n\nDévelopper, faire évoluer et maintenir des flux d'intégration de données en Talend (ETL/ESB)\nRéaliser et exécuter des tests unitaires\nRédiger et maintenir la base de documentation technique\nContribuer à l’évolution continue de l'écosystème\n\nEnvironnement technique:\n\nTalend :\nSGBD\nGit\nPostman\nGravitee\nActiveMQ\nDocker/Kubernetes\nGitlab CI\n\nSoft Skills:\n\nBonne communication\nRéactivité\nRigueur\nCuriosité\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nOther\n\nIndustries\n\nIT Services and IT Consulting"
+    }
+  ]
 }
