@@ -1455,3 +1455,4 @@
 {"job_count": 1, "run_attempt": "1", "run_id": "50234950979", "timestamp": "2026-12-18T05:48:20Z", "workflow": "indeed"}
 {"job_count": 1, "run_attempt": "1", "run_id": "50235984220", "timestamp": "2026-12-18T05:56:33Z", "workflow": "indeed"}
 {"job_count": 0, "run_attempt": "1", "run_id": "50236323278", "timestamp": "2026-12-18T05:59:13Z", "workflow": "hiringcafe"}
+{"job_count": 0, "run_attempt": "1", "run_id": "50240054909", "timestamp": "2026-12-18T06:27:35Z", "workflow": "glassdoor"}
