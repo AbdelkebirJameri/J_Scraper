@@ -1484,3 +1484,4 @@
 {"job_count": 1, "run_attempt": "1", "run_id": "50528970855", "timestamp": "2026-12-19T19:19:57Z", "workflow": "indeed"}
 {"job_count": 0, "run_attempt": "1", "run_id": "50531403631", "timestamp": "2026-12-19T19:44:13Z", "workflow": "glassdoor"}
 {"job_count": 0, "run_attempt": "1", "run_id": "50532521760", "timestamp": "2026-12-19T19:55:13Z", "workflow": "ziprecruiter"}
+{"job_count": 0, "run_attempt": "1", "run_id": "50532700984", "timestamp": "2026-12-19T19:57:30Z", "workflow": "google_jobs"}
