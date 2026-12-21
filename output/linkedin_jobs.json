@@ -1,18 +1,7 @@
 {
-  "scraped_at": "2026-12-20 23:43 UTC",
-  "total": 1,
+  "scraped_at": "2026-12-21 02:32 UTC",
+  "total": 0,
   "new_count": 0,
-  "jobs": [
-    {
-      "company": "The Missing Piece",
-      "title": "Freelance data-engineer met Talend en Power BI",
-      "location": "Roeselare, Flemish Region, Belgium",
-      "url": "https://www.linkedin.com/jobs/view/4503632158/",
-      "date_posted": "2026-12-20",
-      "salary": "",
-      "ats": "LinkedIn",
-      "description": "Voor een publieke organisatie in West-Vlaanderen versterk je het datateam als dataminer/data-engineer. Je werkt mee aan data-integraties en dashboards die beleidsbeslissingen op basis van data ondersteunen. De werkzaamheden vinden hoofdzakelijk op locatie plaats. Afhankelijk van je ervaring kom je in aanmerking voor een junior- of seniorprofiel.\n\nWat je doet\n\nJe ontwikkelt en optimaliseert data-integraties op basis van ETL, webservices en API's.\nIn overleg met ICT en interne klanten bepaal je welke databronnen nodig zijn en verbeter je de datakwaliteit aan de bron.\nJe vertaalt complexe datastructuren naar gebruiksvriendelijke Power BI-dashboards.\nJe analyseert problemen in data-integratieprocessen en jobs en verhelpt ze.\nJe documenteert je werkzaamheden op een duidelijke manier en bespreekt ze met interne ICT-collega's.\n\nJouw profiel\n\nJe beheerst SQL vlot, waaronder MS SQL en MySQL, en hebt ervaring met data.\nJe hebt ervaring met ETL-tools. Kennis van Talend is een pluspunt.\nJe bent vertrouwd met datawarehouse-modellering, waaronder sterschema's en het Kimball-model.\nJe hebt ervaring met Power BI, in het bijzonder met front-end, DAX en governance voor self-service BI.\nJe hebt gewerkt met API's en webservices, waaronder REST, SOAP, JSON en XML.\nJe kent source control via Subversion of Git.\nKennis van GIS, meer bepaald ArcGIS, en ervaring met MS Reporting Services, BIRT, Java of Linux zijn pluspunten.\n\nShow more\n\nShow less\n\nSeniority level\n\nNot Applicable\n\nEmployment type\n\nFull-time\n\nIndustries\n\nIT System Custom Software Development"
-    }
-  ],
+  "jobs": [],
   "new_jobs": []
 }
