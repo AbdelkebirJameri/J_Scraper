@@ -1,20 +1,20 @@
 # 🔥 LinkedIn — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-21 05:56 UTC*
+*Last updated: 2026-12-21 09:39 UTC*
 
 **4 new role(s)** since last run · 4 total in last 1h
 
-### [Data Engineer GCP BigQuery (H/F) (IT) / Freelance](https://www.linkedin.com/jobs/view/4502843529/) — Free-Work
-- 📍 **Location:** Toulouse, Occitanie, France
+### [Data Engineer - Manager/Specialist](https://www.linkedin.com/jobs/view/4451208606/) — Publicis Sapient France
+- 📍 **Location:** Paris, Île-de-France, France
 - 🕒 **Posted:** 2026-12-21
 
-### [Data Engineer GCP (H/F) (IT) / Freelance](https://www.linkedin.com/jobs/view/4502838842/) — Free-Work
-- 📍 **Location:** Toulouse, Occitanie, France
+### [Data Engineer](https://www.linkedin.com/jobs/view/4502855869/) — Extia
+- 📍 **Location:** Nord, Hauts-de-France, France
 - 🕒 **Posted:** 2026-12-21
 
-### [Data Steward / Data Engineer](https://www.linkedin.com/jobs/view/4502848323/) — Free-Work
-- 📍 **Location:** Mons-en-Barœul, Hauts-de-France, France
+### [Data Engineer AWS Senior / Cloud Data Engineer H/F](https://www.linkedin.com/jobs/view/4504581132/) — Akkodis
+- 📍 **Location:** Lyon, Auvergne-Rhône-Alpes, France
 - 🕒 **Posted:** 2026-12-21
 
-### [Data Engineer Azure / Microsoft Fabric (H/F)](https://www.linkedin.com/jobs/view/4502835942/) — Free-Work
-- 📍 **Location:** Nantes, Pays de la Loire, France
+### [Automation & Data Engineer](https://www.linkedin.com/jobs/view/4428857511/) — Maselis NV
+- 📍 **Location:** Roeselare, Flemish Region, Belgium
 - 🕒 **Posted:** 2026-12-21
