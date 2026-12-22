@@ -1,5 +1,5 @@
 # 🟦 Indeed — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-22 03:34 UTC*
+*Last updated: 2026-12-22 10:50 UTC*
 
 **0 new role(s)** since last run · 1 total in last 24h
 
