@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 21:05 UTC",
+  "scraped_at": "2026-12-23 01:38 UTC",
   "total": 2,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Keyrus",
@@ -40,42 +40,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Keyrus",
-      "title": "Consultant Talend (H/F/NB)",
-      "location": "Levallois-Perret, A8, France",
-      "url": "https://fr.indeed.com/viewjob?jk=5af3854344af7a5b",
-      "direct_url": "https://jobs.keyrus.fr/jobs/1153511-consultant-talend-h-f-nb",
-      "company_url": "https://fr.indeed.com/cmp/Keyrus",
-      "date_posted": "2026-12-22",
-      "description": "**Qui sommes-nous ? Une success story dans la Data et le Digital !**\n\nNotre mission ? Des projets à forte valeur ajoutée pour accroître la performance et la compétitivité des entreprises, faciliter et accélérer leur transformation.\n  \nNotre expertise depuis plus de 25 ans ? Le conseil et l'intégration de solutions innovantes autour de trois domaines :\n\n* Data Intelligence\n\nBusiness Intelligence, Big Data & Analytics, Intelligence Artificielle\n\n* Digital Experience\n\nConseil, Stratégie & Performance Digitales\n\n* Conseil en Management & Transformation\n\nStratégie & Innovation, Pilotage de la Performance & Accompagnement des Projets\n\n  \n\nNous sommes plus de 3000 talents sur plus de 20 pays et 4 continents. Notre ADN ? Innover et entreprendre.\n\n  \n\n**Qui êtes-vous ?**\n\n* Vous participez depuis au moins 10 ans à la réalisation de projets Talend ;\n* Vous souhaitez évoluer en tant que Lead Technique Talend ;\n* Vous aimez animer des ateliers Talend et former vos collègues ;\n* Vous avez des connaissances avancées sur les solutions Talend DI et/ou ESB ;\n* Vous avez des connaissances avancées sur les langages SQL et/ou JAVA ;\n* Vous avez des connaissances avancées sur les consoles d’administration TAC et/ou TMC ;\n* Vous avez de bonnes connaissances sur l’architecture de la plateforme Talend\n* Vous avez de bonnes connaissances sur les structures XML et/ou JSON ;\n* Vous avez de bonnes connaissances sur les web services REST et/ou SOAP ;\n* Vous avez de bonnes connaissances sur Git ;\n* Vous avez de bonnes connaissances sur les « message broker » ACTIVEMQ et/ou KAFKA ;\n* Vous avez de bonnes connaissances sur le CI/CD (Jenkins, Gitlab, etc…)\n\n* Vous avez de bonnes connaissances sur les solutions de Cloud Data Warehouse telles que Snowflake, Redshift, Big Query, etc…\n* Vous avez de bonnes connaissances sur les solutions de Cloud Data Lake telles que Databricks\n* Vous avez des notions fonctionnelles dans les différents secteurs métier de nos clients (Banque, Retail, Transport, etc…)\n* Idéalement vous possédez des certifications sur Talend\n\n  \n\n***Quelles seront vos missions ?***\n\nAu sein de l’une de nos Business Unit Data, vous intègrerez une équipe de 200 Data Specialists (Data Engineer, Big Data, Data Scientists, Data Analytics, DevOps, CloudOps, Data Architecte…), capables d’accompagner nos clients dans la mise en œuvre d’une stratégie data cloud globale.\n\nVous interviendrez sur les sujets suivants (liste non exhaustive) :\n\n* Participation à l’avant-vente Talend\n* Aide à la mise en place de l’architecture Talend dans l’environnement On Premises ou Cloud du client\n* Mise en place des pipelines CI/CD pour l’automatisation des build, test et déploiement\n* Mise en place de bonnes pratiques Talend à destination des équipes client\n* Mise en place des templates ou frameworks\n* Audit de la stack technologique du client (Installation Talend, Flux Talend, Pipelines CI/CD) ;\n* Identification et Résolution des problèmes de performance et de robustesse des flux dans l’environnement du client\n* Accompagnement de nos clients sur l’appropriation de nos solutions ;\n* Formation des équipes client et internes sur les solutions Talend DI & ESB\n* Participation à l’animation des communautés data Keyrus (Articles, Rex, Webinar, etc…)\n* Participation aux avant-ventes\n* Participation aux réponses aux appels d’offre\n\n  \n  \n\n**Pourquoi nous rejoindre ?**\n\n* Intégrer et participer à l’animation d’une communauté d’experts curieux et passionnés ;\n* Bénéficier d’un suivi et d’un suivi et d’un management de proximité ;\n* Evoluer dans un environnement multiculturel et favorisant la mobilité internationale et le télétravail à hauteur de 2 jours par semaines ;\n* Vous former via notre plateforme MyKLX, proposant un large catalogue de formations certifiantes ainsi que des accès aux plateformes éditeurs;\n* Participer à l’animation d’une communauté, aux différents afterworks, …etc.\n* A travers une Mission Santé-Handicap dédiée, Keyrus déploie une politique de recrutement et met en place un environnement Handi-accueillants. Tous nos postes sont ouverts aux personnes en situation de handicap ;\n* Keyrus a été classé dans le palmarès Le Point « Les entreprises les plus responsables de France 2022 » sur la base d'indicateurs dérivés, entre autres, de rapports sur la RSE.",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Keyrus",
-      "title": "Tech Lead Talend H/F - Paris",
-      "location": "Levallois-Perret, A8, France",
-      "url": "https://fr.indeed.com/viewjob?jk=cdd90f4a8cbc3d08",
-      "direct_url": "https://jobs.keyrus.fr/jobs/3213939-tech-lead-talend-h-f-paris",
-      "company_url": "https://fr.indeed.com/cmp/Keyrus",
-      "date_posted": "2026-12-22",
-      "description": "**Qui sommes-nous ? Une success story dans la Data et le Digital !**\n\nNotre mission ? Des projets à forte valeur ajoutée pour accroître la performance et la compétitivité des entreprises, faciliter et accélérer leur transformation.\n  \nNotre expertise depuis plus de 20 ans ? Le conseil et l'intégration de solutions innovantes autour de trois domaines :\n\n* Data Intelligence\n\nBusiness Intelligence, Big Data & Analytics, Intelligence Artificielle\n\n* Digital Experience\n\nConseil, Stratégie & Performance Digitales\n\n* Conseil en Management & Transformation\n\nStratégie & Innovation, Pilotage de la Performance & Accompagnement des Projets\n  \nNous sommes plus de 3000 talents sur plus de 20 pays et 4 continents. Notre ADN ? Innover et entreprendre.\n\n**Votre rôle au sein de Keyrus :**\n\n* Mettre à profit votre expertise Talend sur des projets de grande envergure auprès de nos clients\n* Booster votre progression et développer le périmètre de vos responsabilités (projet, développement commercial, avant-vente, accompagnement d’équipes …) dans une structure à taille humaine qui valorise l’initiative et l’innovation\n* Être l'interlocuteur privilégié de vos clients et travailler avec nos experts aux profils différents\n* Vous intervenez sur des sujets d’avant-vente et de conseils, et effectuez des préconisations sur les architectures cibles de nos clients\n* Vous concevez et mettez en œuvre des flux d’intégration\n* Vous optimisez la performance et la qualité logicielle de nos solutions\n* Vous animez des formations et partagez vos compétences et connaissances\n* Vous participez activement au sein de notre communauté Data et communiquez avec les éditeurs...\n\n**Votre rôle sur nos projets :**\n\n* Vous intervenez sur des sujets d’avant-vente et de conseils et effectuez des préconisations sur les architectures cibles de nos clients\n* Vous concevez et mettez en œuvre des flux d’intégration\n* Vous optimisez la performance et la qualité logicielle de nos solutions\n* Vous animez des formations et partagez vos compétences et connaissances\n* Vous participez activement au sein de notre communauté Data et communiquez avec les éditeurs...\n\n**Votre profil :**\n\nIssu(e) d'une formation supérieure Bac + 5 (école d’ingénieur ou formation universitaire en informatique), vous bénéficiez d'une expérience de 5 ans minimum sur Talend et dans l’intégration de données.\n\n* Vous êtes un expert du nettoyage, de la mise en conformité et de la modélisation de données, et avez d’excellentes connaissances de BDD\n* Vous maitrisez la partie Data Integration et idéalement un module complémentaire parmi l'ESB, la Data Quality (Data Prep et Stewardship), le Big Data, le CDC, Stitch Data Loader ou Data Catalog\n* Les flux SQL n’ont plus de secret pour vous\n* Vous avez une bonne connaissance du marché Data et de ses tendances\n* Vous êtes doté(e) d’un bon esprit de synthèse et d’analyse, vous avez démontré des qualités rédactionnelles, vous êtes à l’aise à l’oral et communiquez facilement avec tous types d’interlocuteurs.\n* Connaissance d’autres ETL (DBT, Fivetran, Matillon ),\n\nCette offre vous correspond ?\n\nNous serions ravis de pouvoir échanger avec vous !...\n\n**Pourquoi nous rejoindre ?**\n\nPour intégrer une communauté d’experts curieux et passionnés et évoluer dans un environnement multiculturel, formateur et favorisant la mobilité internationale.\n\nParce que notre culture d’entreprise favorise la diversité et l’inclusion. Cette diversité fait notre force : elle participe à l’innovation, au dynamisme et à l'évolution de notre organisation\n\nParce que vous êtes #DataGeek, #DigitalAddict, #InnovationLover !\n\n*A travers une Mission Santé-Handicap dédiée, Keyrus déploie une politique de recrutement et met en place un environnement Handi-accueillants. Tous nos postes sont ouverts aux personnes en situation de handicap.*\n\n***Keyrus a été classé dans le palmarès Le Point « Les entreprises les plus responsables de France 2022 » sur la base d'indicateurs dérivés, entre autres, de rapports sur la RSE.***\n\nParce que vous êtes #DataGeek, #DigitalAddict, #InnovationLover !\n  \n**#KeyrusRocks #YouRock**\n\n  \n\nKeyrus est une entreprise où il fait bon vivre et travailler !\n  \nDécouvrez :\n\n* La vie chez Keyrus en 60 sec\n* Keyrus en 3 mots\n* Nos animations pour nos collaborateurs sur Facebook et sur Instagram.\n* Notre vidéo par Welcome To The Jungle",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
