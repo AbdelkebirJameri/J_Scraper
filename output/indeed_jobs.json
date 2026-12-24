@@ -1,7 +1,45 @@
 {
-  "scraped_at": "2026-12-24 09:26 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-24 20:49 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "SCALESYS",
+      "title": "Tech Lead Talend (H/F)",
+      "location": "Paris, A8, France",
+      "url": "https://fr.indeed.com/viewjob?jk=d792eddf5985bcb6",
+      "direct_url": "https://scalesys.fr/offre-emploi/tech-lead-talend-h-f-job-142/?utm_source=indeed&utm_medium=xml_feed&source=Indeed",
+      "company_url": "https://fr.indeed.com/cmp/Scalesys",
+      "date_posted": "2026-12-24",
+      "description": "Poste en CDI à pourvoir au sein de Scalesys.\n\n**Introduction**\n----------------\n\nScalesys est une entreprise de conseil spécialisée sur SAP. Depuis 5 ans nos équipes accompagnent nos clients du CAC 40 principalement dans la migration SAP vers S/4HANA. Nous les aidons également dans l'intégration, hosting, MOA/AMOA, managed services, et maintenance & support. Nous sommes des experts du secteur, ce qui nous permet d’avoir une écoute active, de livrer ce qu’on promet, et de grandir avec nos clients sur le long terme. Listen, Execute, Scale représentent nos étapes pour transformer l’excellence en réalité. Mais au-delà de la tech, c’est une véritable aventure où chaque talent compte.\n\n**Description du poste**\n------------------------\n\n**Contexte**\n\nNotre client recherche un Tech Lead Talend senior pour fiabiliser ses flux de données, essentiels aux échanges entre ses applications.  \nRéférent technique Talend, vous aurez pour priorité de stabiliser la production et de traiter durablement les incidents récurrents. Vous encadrerez les développeurs et les consultants, et ferez le lien avec les équipes métier. Vous contribuerez ensuite à sécuriser la migration des flux vers MuleSoft.\n\n**Missions**\n\n* Concevoir et développer des flux d'intégration de données robustes et performants avec Talend (ETL, ESB) et des batchs Java.\n* Diagnostiquer et résoudre durablement les incidents de production, et mettre en place des solutions pour les anticiper.\n* Assurer la conformité des développements aux standards techniques, aux meilleures pratiques et aux architectures définies.\n* Réaliser des revues de code et valider les choix techniques de l'équipe.\n* Encadrer techniquement les développeurs et consultants Talend, les accompagner dans leur montée en compétences et la résolution de problèmes complexes.\n* Structurer la passation avec les équipes basées en Inde.\n* Participer à la définition des architectures techniques et à l'évaluation des solutions, notamment dans le cadre de la migration vers MuleSoft.\n* Optimiser les performances des traitements et garantir la qualité des données.\n* Rédiger la documentation technique associée aux développements.\n* Recueillir les besoins des équipes métier et les traduire en spécifications techniques pour les développeurs, en lien avec les architectes et les chefs de projet.\n\n**Profil du candidat**\n----------------------\n\n**Compétences techniques**\n\n* Expérience significative (minimum 7 ans) en développement et architecture de solutions d'intégration de données avec Talend.\n* Maîtrise avancée de Talend ETL et Talend ESB.\n* Bonne maîtrise de Java pour le développement et la maintenance de batchs.\n* Maîtrise avancée de SQL et des bases de données relationnelles (Oracle, SQL Server, PostgreSQL, etc.).\n* Expérience concrète de la gestion et de la résolution d'incidents en production.\n* La connaissance de MuleSoft est un plus.\n\n**Compétences comportementales**\n\n* Leadership : vous savez fixer un cadre, challenger une équipe et faire respecter les engagements.\n* Sens du résultat : vous proposez des solutions concrètes et les menez jusqu'au bout.\n* Communication : vous êtes à l'aise avec le métier comme avec la technique, et savez rendre clair un sujet complexe.\n* Fiabilité et transparence : vous alertez tôt et donnez une vision claire de l'avancement.\n* Autonomie, rigueur et sens des responsabilités.\n* Réactivité et sang-froid face aux incidents de production.\n* Aisance dans un environnement multiculturel, avec des équipes à distance.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "SCALESYS",
+      "title": "Tech Lead Talend (H/F)",
+      "location": "Paris, A8, France",
+      "url": "https://fr.indeed.com/viewjob?jk=d792eddf5985bcb6",
+      "direct_url": "https://scalesys.fr/offre-emploi/tech-lead-talend-h-f-job-142/?utm_source=indeed&utm_medium=xml_feed&source=Indeed",
+      "company_url": "https://fr.indeed.com/cmp/Scalesys",
+      "date_posted": "2026-12-24",
+      "description": "Poste en CDI à pourvoir au sein de Scalesys.\n\n**Introduction**\n----------------\n\nScalesys est une entreprise de conseil spécialisée sur SAP. Depuis 5 ans nos équipes accompagnent nos clients du CAC 40 principalement dans la migration SAP vers S/4HANA. Nous les aidons également dans l'intégration, hosting, MOA/AMOA, managed services, et maintenance & support. Nous sommes des experts du secteur, ce qui nous permet d’avoir une écoute active, de livrer ce qu’on promet, et de grandir avec nos clients sur le long terme. Listen, Execute, Scale représentent nos étapes pour transformer l’excellence en réalité. Mais au-delà de la tech, c’est une véritable aventure où chaque talent compte.\n\n**Description du poste**\n------------------------\n\n**Contexte**\n\nNotre client recherche un Tech Lead Talend senior pour fiabiliser ses flux de données, essentiels aux échanges entre ses applications.  \nRéférent technique Talend, vous aurez pour priorité de stabiliser la production et de traiter durablement les incidents récurrents. Vous encadrerez les développeurs et les consultants, et ferez le lien avec les équipes métier. Vous contribuerez ensuite à sécuriser la migration des flux vers MuleSoft.\n\n**Missions**\n\n* Concevoir et développer des flux d'intégration de données robustes et performants avec Talend (ETL, ESB) et des batchs Java.\n* Diagnostiquer et résoudre durablement les incidents de production, et mettre en place des solutions pour les anticiper.\n* Assurer la conformité des développements aux standards techniques, aux meilleures pratiques et aux architectures définies.\n* Réaliser des revues de code et valider les choix techniques de l'équipe.\n* Encadrer techniquement les développeurs et consultants Talend, les accompagner dans leur montée en compétences et la résolution de problèmes complexes.\n* Structurer la passation avec les équipes basées en Inde.\n* Participer à la définition des architectures techniques et à l'évaluation des solutions, notamment dans le cadre de la migration vers MuleSoft.\n* Optimiser les performances des traitements et garantir la qualité des données.\n* Rédiger la documentation technique associée aux développements.\n* Recueillir les besoins des équipes métier et les traduire en spécifications techniques pour les développeurs, en lien avec les architectes et les chefs de projet.\n\n**Profil du candidat**\n----------------------\n\n**Compétences techniques**\n\n* Expérience significative (minimum 7 ans) en développement et architecture de solutions d'intégration de données avec Talend.\n* Maîtrise avancée de Talend ETL et Talend ESB.\n* Bonne maîtrise de Java pour le développement et la maintenance de batchs.\n* Maîtrise avancée de SQL et des bases de données relationnelles (Oracle, SQL Server, PostgreSQL, etc.).\n* Expérience concrète de la gestion et de la résolution d'incidents en production.\n* La connaissance de MuleSoft est un plus.\n\n**Compétences comportementales**\n\n* Leadership : vous savez fixer un cadre, challenger une équipe et faire respecter les engagements.\n* Sens du résultat : vous proposez des solutions concrètes et les menez jusqu'au bout.\n* Communication : vous êtes à l'aise avec le métier comme avec la technique, et savez rendre clair un sujet complexe.\n* Fiabilité et transparence : vous alertez tôt et donnez une vision claire de l'avancement.\n* Autonomie, rigueur et sens des responsabilités.\n* Réactivité et sang-froid face aux incidents de production.\n* Aisance dans un environnement multiculturel, avec des équipes à distance.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
