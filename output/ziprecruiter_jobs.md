@@ -1,5 +1,5 @@
 # 🟧 ZipRecruiter — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-25 01:31 UTC*
+*Last updated: 2026-12-25 09:18 UTC*
 
 **0 new role(s)** since last run · 0 total in last 24h
 
