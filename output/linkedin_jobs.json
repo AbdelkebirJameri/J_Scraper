@@ -1,7 +1,29 @@
 {
-  "scraped_at": "2026-12-28 00:16 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-28 06:49 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Cabinet EKINOX",
+      "title": "Data Analyst / Data Engineer, qualité des données (SQL, Python) H/F",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.linkedin.com/jobs/view/4506676700/",
+      "date_posted": "2026-12-28",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "Notre client est un éditeur SaaS B2B dans la protection sociale / RH, en forte croissance et basé à Paris. Pour accompagner son développement, il renforce son équipe data.\n\nPOSTE / MISSIONS\n\nLe contexte\n\nLa plateforme de notre client rassemble des données sociales et RH provenant de nombreuses sources différentes. La plus grande partie est traitée automatiquement. Vous intervenez sur la fiabilité de ces données et sur les cas qui demandent une analyse, avec un rôle entre data analyst et data engineer.\n\nVos missions\n\nSurveiller les données qui entrent sur la plateforme et repérer les incohérences - Comprendre l'origine des écarts et corriger les données - Écrire et faire évoluer des tests automatisés sur les bases - Construire une démarche commune de qualité des données, déclinée pour chaque client - Aller chercher dans les données les réponses aux questions des équipes métier - Améliorer les traitements qui rapprochent les différentes sources - Documenter les règles de gestion et les traitements\n\nEnvironnement technique\n\nSQL et Python - PostgreSQL, organisation des données en couches (bronze, silver, gold) - Plateforme SaaS multi-clients, traitements conteneurisés dans le cloud\n\nRémunération : 45 000 à 65 000 € brut annuel selon profil\n\nPROFIL RECHERCHÉ\n\nAu moins 3 ans d'expérience\n, avec un profil junior à intermédiaire et une vraie envie de progresser.\n\nCompétences\n\nTrès bon niveau en SQL - Python pour manipuler et analyser des données - Expérience d'intégration de flux de données complexes - Pratique des tests sur les données (pytest ou équivalent) - Un premier contact avec la paie, l'assurance ou les données RH est un vrai plus\n\nQualités\n\nRigueur et goût du détail - Esprit d'analyse pour traquer les anomalies - Intérêt pour les règles de gestion et le dialogue avec les équipes métier - Capacité à bien comprendre l'existant avant de le faire évoluer - Anglais professionnel\n\nAVANTAGES\n\nCDI, statut cadre - Télétravail partiel - Participation aux frais de transport - Accompagnement structuré à la prise de poste - Perspectives d'évolution, y compris vers de l'encadrement - Rémunération : 45 000 à 65 000 € brut annuel selon profil\n\nShow more\n\nShow less\n\nSeniority level\n\nEntry level\n\nEmployment type\n\nFull-time\n\nIndustries\n\nExecutive Search Services"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Cabinet EKINOX",
+      "title": "Data Analyst / Data Engineer, qualité des données (SQL, Python) H/F",
+      "location": "Paris, Île-de-France, France",
+      "url": "https://www.linkedin.com/jobs/view/4506676700/",
+      "date_posted": "2026-12-28",
+      "salary": "",
+      "ats": "LinkedIn",
+      "description": "Notre client est un éditeur SaaS B2B dans la protection sociale / RH, en forte croissance et basé à Paris. Pour accompagner son développement, il renforce son équipe data.\n\nPOSTE / MISSIONS\n\nLe contexte\n\nLa plateforme de notre client rassemble des données sociales et RH provenant de nombreuses sources différentes. La plus grande partie est traitée automatiquement. Vous intervenez sur la fiabilité de ces données et sur les cas qui demandent une analyse, avec un rôle entre data analyst et data engineer.\n\nVos missions\n\nSurveiller les données qui entrent sur la plateforme et repérer les incohérences - Comprendre l'origine des écarts et corriger les données - Écrire et faire évoluer des tests automatisés sur les bases - Construire une démarche commune de qualité des données, déclinée pour chaque client - Aller chercher dans les données les réponses aux questions des équipes métier - Améliorer les traitements qui rapprochent les différentes sources - Documenter les règles de gestion et les traitements\n\nEnvironnement technique\n\nSQL et Python - PostgreSQL, organisation des données en couches (bronze, silver, gold) - Plateforme SaaS multi-clients, traitements conteneurisés dans le cloud\n\nRémunération : 45 000 à 65 000 € brut annuel selon profil\n\nPROFIL RECHERCHÉ\n\nAu moins 3 ans d'expérience\n, avec un profil junior à intermédiaire et une vraie envie de progresser.\n\nCompétences\n\nTrès bon niveau en SQL - Python pour manipuler et analyser des données - Expérience d'intégration de flux de données complexes - Pratique des tests sur les données (pytest ou équivalent) - Un premier contact avec la paie, l'assurance ou les données RH est un vrai plus\n\nQualités\n\nRigueur et goût du détail - Esprit d'analyse pour traquer les anomalies - Intérêt pour les règles de gestion et le dialogue avec les équipes métier - Capacité à bien comprendre l'existant avant de le faire évoluer - Anglais professionnel\n\nAVANTAGES\n\nCDI, statut cadre - Télétravail partiel - Participation aux frais de transport - Accompagnement structuré à la prise de poste - Perspectives d'évolution, y compris vers de l'encadrement - Rémunération : 45 000 à 65 000 € brut annuel selon profil\n\nShow more\n\nShow less\n\nSeniority level\n\nEntry level\n\nEmployment type\n\nFull-time\n\nIndustries\n\nExecutive Search Services"
+    }
+  ]
 }
