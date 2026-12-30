@@ -1712,3 +1712,4 @@
 {"job_count": 9, "run_attempt": "1", "run_id": "52734318994", "timestamp": "2026-12-30T11:50:10Z", "workflow": "linkedin"}
 {"job_count": 0, "run_attempt": "1", "run_id": "52739742675", "timestamp": "2026-12-30T11:50:45Z", "workflow": "hiringcafe"}
 {"job_count": 0, "run_attempt": "1", "run_id": "52843226560", "timestamp": "2026-12-30T21:59:18Z", "workflow": "linkedin"}
+{"job_count": 0, "run_attempt": "1", "run_id": "52848337913", "timestamp": "2026-12-30T21:59:58Z", "workflow": "glassdoor"}
