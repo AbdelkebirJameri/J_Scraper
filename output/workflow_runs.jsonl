@@ -1710,3 +1710,4 @@
 {"job_count": 0, "run_attempt": "1", "run_id": "52670941932", "timestamp": "2026-12-30T03:27:01Z", "workflow": "glassdoor"}
 {"job_count": 0, "run_attempt": "1", "run_id": "52733313947", "timestamp": "2026-12-30T10:43:26Z", "workflow": "biotech"}
 {"job_count": 9, "run_attempt": "1", "run_id": "52734318994", "timestamp": "2026-12-30T11:50:10Z", "workflow": "linkedin"}
+{"job_count": 0, "run_attempt": "1", "run_id": "52739742675", "timestamp": "2026-12-30T11:50:45Z", "workflow": "hiringcafe"}
