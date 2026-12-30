@@ -1,6 +1,16 @@
 # 🔥 LinkedIn — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-29 22:05 UTC*
+*Last updated: 2026-12-30 02:59 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**3 new role(s)** since last run · 3 total in last 1h
 
-No new roles since the last run.
+### [Snowflake Data Engineer](https://www.linkedin.com/jobs/view/4480033999/) — Cegeka
+- 📍 **Location:** Flemish Region, Belgium
+- 🕒 **Posted:** 2026-12-30
+
+### [Data Engineer MS Fabric](https://www.linkedin.com/jobs/view/4491909426/) — Cegeka
+- 📍 **Location:** Flemish Region, Belgium
+- 🕒 **Posted:** 2026-12-30
+
+### [Data Engineer expérimenté](https://www.linkedin.com/jobs/view/4440575182/) — NSI
+- 📍 **Location:** Braine-l’Alleud, Walloon Region, Belgium
+- 🕒 **Posted:** 2026-12-30
