@@ -1,5 +1,5 @@
 # 🎓 CSU Careers — California State University Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-29 22:23 UTC*
+*Last updated: 2026-12-30 22:26 UTC*
 
 **0 new role(s)** since last run · 0 total in current CSU Careers postings
 
