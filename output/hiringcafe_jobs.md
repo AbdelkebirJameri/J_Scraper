@@ -1,5 +1,5 @@
 # ☕ HiringCafe — Data Engineer - Talend / ETL Roles
-*Last updated: 2026-12-30 22:33 UTC*
+*Last updated: 2026-12-31 03:13 UTC*
 
 **0 new role(s)** since last run · 0 total in last 30d
 
