@@ -1728,3 +1728,4 @@
 {"job_count": 0, "run_attempt": "1", "run_id": "52956760559", "timestamp": "2026-12-31T11:31:41Z", "workflow": "google_jobs"}
 {"job_count": 0, "run_attempt": "1", "run_id": "52958293602", "timestamp": "2026-12-31T11:42:18Z", "workflow": "hiringcafe"}
 {"job_count": 0, "run_attempt": "1", "run_id": "53043766251", "timestamp": "2026-12-31T21:59:08Z", "workflow": "glassdoor"}
+{"job_count": 0, "run_attempt": "1", "run_id": "53045208631", "timestamp": "2026-12-31T22:01:42Z", "workflow": "ziprecruiter"}
