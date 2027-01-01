@@ -1,5 +1,5 @@
 # 🔎 Google Jobs — Data Engineer - Talend / ETL Roles
-*Last updated: 2027-01-01 03:11 UTC*
+*Last updated: 2027-01-01 11:47 UTC*
 
 **0 new role(s)** since last run · 0 total in last 24h
 
